@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Somatic Therapists Boulder | Body-Centered Healing</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9675;</span>
+        <div>
+          <span class="logo-title">Somatic Boulder</span>
+          <span class="logo-sub">Body-Centered Therapists Directory</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#directory">Directory</a>
+        <a href="#about">About Somatic Therapy</a>
+        <a href="#bodywork">Bodywork Integration</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Find Your Somatic Therapist<br/><span>in Boulder, Colorado</span></h1>
+      <p class="hero-sub">Connect with therapists who work with the body, not just the mind. Browse practitioners specializing in trauma, nervous-system regulation, and holistic healing — including those who weave hands-on bodywork directly into their sessions.</p>
+      <div class="hero-badges">
+        <span class="badge badge-green">&#10003; Verified Practitioners</span>
+        <span class="badge badge-blue">&#9733; Rated &amp; Reviewed</span>
+        <span class="badge badge-purple">&#9670; Bodywork Integration Highlighted</span>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#f8f6f1"/></svg>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SOMATIC THERAPY ===== -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2 class="section-title">What Is Somatic Therapy?</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon">&#9878;</div>
+          <h3>Body-Centered Healing</h3>
+          <p>Somatic therapy recognizes that trauma and stress are stored in the body, not only the mind. Practitioners guide clients to notice physical sensations, posture, and movement as windows into emotional and psychological patterns.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">&#9775;</div>
+          <h3>Nervous System Regulation</h3>
+          <p>Drawing on polyvagal theory and neuroscience, somatic approaches help clients move out of fight/flight/freeze states and build a more resilient, regulated nervous system capable of safety and connection.</p>
+        </div>
+        <div class="about-card about-card--highlight" id="bodywork">
+          <div class="about-icon">&#9672;</div>
+          <h3>Bodywork + Talk Therapy</h3>
+          <p>Some practitioners go further — integrating hands-on bodywork (craniosacral, structural work, touch-based Somatic Experiencing) alongside verbal processing. These hybrid sessions can accelerate healing when words alone fall short.</p>
+          <span class="bodywork-pill">&#9670; Highlighted in this directory</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FILTER BAR ===== -->
+  <section id="directory" class="filter-section">
+    <div class="container">
+      <h2 class="section-title">Boulder Therapist Directory</h2>
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="searchInput" placeholder="Search by name, modality, or specialty…" />
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip chip--active" data-filter="all">All Therapists</button>
+          <button class="chip chip--bodywork" data-filter="bodywork">&#9670; Bodywork Integrated</button>
+          <button class="chip" data-filter="se">Somatic Experiencing</button>
+          <button class="chip" data-filter="emdr">EMDR</button>
+          <button class="chip" data-filter="hakomi">Hakomi</button>
+          <button class="chip" data-filter="sensorimotor">Sensorimotor</button>
+          <button class="chip" data-filter="ifs">IFS</button>
+          <button class="chip" data-filter="movement">Movement / Dance</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount"></p>
+    </div>
+  </section>
+
+  <!-- ===== THERAPIST CARDS ===== -->
+  <section class="cards-section">
+    <div class="container">
+      <div class="cards-grid" id="therapistGrid">
+
+        <!-- Card 1: Sarah Chen -->
+        <article class="therapist-card bodywork-integrated" data-tags="se emdr bodywork trauma anxiety">
+          <div class="card-top">
+            <div class="avatar" style="background:#c8d8b0;">SC</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Sarah Chen, LPC</h3>
+                <span class="bodywork-badge" title="Integrates hands-on bodywork into talk therapy">&#9670; Bodywork Integrated</span>
+              </div>
+              <p class="credentials">Licensed Professional Counselor &bull; 14 years experience</p>
+              <p class="location">&#128205; North Boulder &bull; In-person &amp; Telehealth</p>
+              <div class="stars" aria-label="4.9 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="half-star">&#9733;</span>
+                <span class="rating-num">4.9</span>
+                <span class="review-count">(47 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Somatic Experiencing (SE)</span>
+            <span class="mod">EMDR</span>
+            <span class="mod mod-bodywork">Craniosacral Touch</span>
+            <span class="mod">Polyvagal-Informed</span>
+            <span class="mod">Mindfulness-Based</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Complex trauma (CPTSD), anxiety, attachment wounds, chronic pain, dissociation
+          </div>
+
+          <div class="bodywork-note">
+            <div class="bodywork-note-icon">&#9670;</div>
+            <p><strong>Bodywork Integration:</strong> Sarah weaves light touch and craniosacral work into sessions when appropriate and consented to. She trained with Peter Levine's Somatic Experiencing Trauma Institute and has advanced certification in trauma touch therapy.</p>
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">M.T.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Jan 2026</span>
+              </div>
+              <p>"Working with Sarah changed my relationship with my own body. After years of talk therapy that never quite touched the root of my trauma, the somatic approach — especially the gentle touch work — helped me release things I couldn't reach with words alone."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">R.K.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Nov 2025</span>
+              </div>
+              <p>"Sarah's integration of craniosacral touch with talk therapy is unlike anything I've experienced. She always checks in about comfort, and the results have been remarkable for my chronic tension."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$175–200 / 50 min</span>
+            <span class="insurance">Sliding scale available</span>
+          </div>
+        </article>
+
+        <!-- Card 2: Michael Rivera -->
+        <article class="therapist-card bodywork-integrated" data-tags="sensorimotor hakomi bodywork trauma depression relationships">
+          <div class="card-top">
+            <div class="avatar" style="background:#b8c8d8;">MR</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Michael Rivera, PhD</h3>
+                <span class="bodywork-badge">&#9670; Bodywork Integrated</span>
+              </div>
+              <p class="credentials">Licensed Psychologist &bull; 19 years experience</p>
+              <p class="location">&#128205; Pearl Street District &bull; In-person only</p>
+              <div class="stars" aria-label="4.8 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="half-star">&#9733;</span>
+                <span class="rating-num">4.8</span>
+                <span class="review-count">(62 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Sensorimotor Psychotherapy</span>
+            <span class="mod mod-bodywork">Hakomi (touch-based)</span>
+            <span class="mod">Somatic Experiencing</span>
+            <span class="mod">Attachment-Based</span>
+            <span class="mod">Parts Work (IFS)</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Developmental trauma, depression, relationship patterns, men's issues, identity
+          </div>
+
+          <div class="bodywork-note">
+            <div class="bodywork-note-icon">&#9670;</div>
+            <p><strong>Bodywork Integration:</strong> Michael is a Certified Hakomi Therapist and Sensorimotor Psychotherapy practitioner. Both methods use mindful, therapist-facilitated touch as a therapeutic tool — always at the client's pace and with explicit consent.</p>
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">J.B.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Feb 2026</span>
+              </div>
+              <p>"Michael's Hakomi approach helped me understand patterns I'd carried since childhood. The way he uses mindfulness and gentle touch to access the body's wisdom is profound. I've made more progress in 6 months than in years of traditional therapy."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">A.L.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Dec 2025</span>
+              </div>
+              <p>"Brilliant, grounded, and deeply skilled. Dr. Rivera creates a safe container for some very deep work. His integration of bodywork and psychology is masterful."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$220–250 / 50 min</span>
+            <span class="insurance">Out-of-network superbills</span>
+          </div>
+        </article>
+
+        <!-- Card 3: Jennifer Walsh -->
+        <article class="therapist-card" data-tags="se ifs trauma anxiety womens">
+          <div class="card-top">
+            <div class="avatar" style="background:#d8c8b8;">JW</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Jennifer Walsh, LCSW</h3>
+              </div>
+              <p class="credentials">Licensed Clinical Social Worker &bull; 11 years experience</p>
+              <p class="location">&#128205; South Boulder &bull; In-person &amp; Telehealth</p>
+              <div class="stars" aria-label="4.7 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="half-star-dim">&#9733;</span>
+                <span class="rating-num">4.7</span>
+                <span class="review-count">(38 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Somatic Experiencing (SE)</span>
+            <span class="mod">Internal Family Systems (IFS)</span>
+            <span class="mod">Polyvagal Theory</span>
+            <span class="mod">EMDR</span>
+            <span class="mod">Mindfulness-Based CBT</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Trauma, anxiety, women's issues, burnout, life transitions, perinatal mental health
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">S.D.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Jan 2026</span>
+              </div>
+              <p>"Jennifer has a gift for helping you understand how your nervous system works and how to work with it rather than against it. Her SE approach has been transformative for my anxiety."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">C.M.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Oct 2025</span>
+              </div>
+              <p>"Incredibly knowledgeable about trauma and the body. She blends IFS and SE seamlessly. I only wish she had more availability."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$155–175 / 50 min</span>
+            <span class="insurance">Aetna, Cigna accepted</span>
+          </div>
+        </article>
+
+        <!-- Card 4: David Thompson -->
+        <article class="therapist-card bodywork-integrated" data-tags="bodywork craniosacral se trauma chronic-pain somatic">
+          <div class="card-top">
+            <div class="avatar" style="background:#c0b8d8;">DT</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>David Thompson, MA, LPC</h3>
+                <span class="bodywork-badge">&#9670; Bodywork Integrated</span>
+              </div>
+              <p class="credentials">Licensed Professional Counselor &bull; 17 years experience</p>
+              <p class="location">&#128205; East Boulder &bull; In-person only</p>
+              <div class="stars" aria-label="5.0 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                <span class="rating-num">5.0</span>
+                <span class="review-count">(29 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Biodynamic Craniosacral Therapy</span>
+            <span class="mod mod-bodywork">Somatic Experiencing + Touch</span>
+            <span class="mod mod-bodywork">Rolfing-Informed Movement</span>
+            <span class="mod">Trauma-Sensitive Yoga</span>
+            <span class="mod">Psychodynamic</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Chronic pain, fibromyalgia, traumatic brain injury, shock trauma, somatic dissociation
+          </div>
+
+          <div class="bodywork-note">
+            <div class="bodywork-note-icon">&#9670;</div>
+            <p><strong>Bodywork Integration:</strong> David is a rare practitioner who holds both a psychotherapy license and full certification as a Biodynamic Craniosacral Therapist. Sessions fluidly move between table-based bodywork and seated talk therapy. He is also trained in Rolfing-informed movement education.</p>
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">P.H.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Feb 2026</span>
+              </div>
+              <p>"David is extraordinary. After a car accident left me with chronic pain and PTSD, I couldn't get relief through either physical therapy or talk therapy alone. His integrated sessions — part craniosacral, part emotional processing — are the only thing that has worked."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">N.W.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Jan 2026</span>
+              </div>
+              <p>"I've never experienced anything like David's sessions. He holds both the psychological and physical simultaneously. A true healer."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$200–240 / 60 min</span>
+            <span class="insurance">HSA/FSA accepted</span>
+          </div>
+        </article>
+
+        <!-- Card 5: Amanda Foster -->
+        <article class="therapist-card bodywork-integrated" data-tags="movement yoga bodywork se trauma anxiety body-image">
+          <div class="card-top">
+            <div class="avatar" style="background:#d8b8c0;">AF</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Amanda Foster, LPC, RYT-500</h3>
+                <span class="bodywork-badge">&#9670; Bodywork Integrated</span>
+              </div>
+              <p class="credentials">Licensed Professional Counselor &bull; Registered Yoga Teacher &bull; 9 years experience</p>
+              <p class="location">&#128205; West Boulder &bull; In-person &amp; Online</p>
+              <div class="stars" aria-label="4.9 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="half-star">&#9733;</span>
+                <span class="rating-num">4.9</span>
+                <span class="review-count">(53 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Trauma-Sensitive Yoga (TSY)</span>
+            <span class="mod mod-bodywork">Yoga Therapy (in-session movement)</span>
+            <span class="mod">Somatic Experiencing</span>
+            <span class="mod">Mindfulness-Based Stress Reduction</span>
+            <span class="mod">Acceptance &amp; Commitment Therapy (ACT)</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Trauma, eating disorders, body image, anxiety, self-compassion, women's wellness
+          </div>
+
+          <div class="bodywork-note">
+            <div class="bodywork-note-icon">&#9670;</div>
+            <p><strong>Bodywork Integration:</strong> Amanda uniquely integrates trauma-sensitive yoga postures and breathing exercises into psychotherapy sessions. Her studio office is set up for both chair/couch talk and mat-based movement. No prior yoga experience needed.</p>
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">L.S.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Feb 2026</span>
+              </div>
+              <p>"Amanda's yoga-integrated therapy sessions are incredible. We might spend part of a session on breathing exercises and gentle poses, then process what came up verbally. It's helped me reconnect with my body in a way I thought impossible after my eating disorder."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">T.B.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Dec 2025</span>
+              </div>
+              <p>"She is so skilled at weaving yoga and therapy together. I leave sessions feeling genuinely lighter, both emotionally and physically."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$160–185 / 50 min</span>
+            <span class="insurance">Sliding scale available</span>
+          </div>
+        </article>
+
+        <!-- Card 6: Robert Kim -->
+        <article class="therapist-card" data-tags="emdr se trauma ptsd veterans first-responders">
+          <div class="card-top">
+            <div class="avatar" style="background:#b8d8c0;">RK</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Robert Kim, PhD</h3>
+              </div>
+              <p class="credentials">Licensed Psychologist &bull; 22 years experience</p>
+              <p class="location">&#128205; Downtown Boulder &bull; In-person &amp; Telehealth</p>
+              <div class="stars" aria-label="4.8 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="half-star">&#9733;</span>
+                <span class="rating-num">4.8</span>
+                <span class="review-count">(74 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">EMDR</span>
+            <span class="mod">Somatic Experiencing (SE)</span>
+            <span class="mod">Prolonged Exposure Therapy</span>
+            <span class="mod">Polyvagal-Informed</span>
+            <span class="mod">Cognitive Processing Therapy (CPT)</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> PTSD, combat trauma, first responders, moral injury, chronic stress, men's mental health
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">D.F.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Jan 2026</span>
+              </div>
+              <p>"As a veteran, I was skeptical of therapy. Dr. Kim's EMDR and somatic approach actually works — no toxic positivity, just solid evidence-based trauma treatment. He understands military culture."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">B.R.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Nov 2025</span>
+              </div>
+              <p>"Highly competent and professional. His EMDR work for PTSD has been life-changing. Would recommend to any first responder looking for real results."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$230–260 / 50 min</span>
+            <span class="insurance">VA-approved, Tricare, BCBS</span>
+          </div>
+        </article>
+
+        <!-- Card 7: Lisa Nguyen -->
+        <article class="therapist-card bodywork-integrated" data-tags="movement dance bodywork se trauma grief grief embodiment">
+          <div class="card-top">
+            <div class="avatar" style="background:#d8d0b0;">LN</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Lisa Nguyen, MA, BC-DMT</h3>
+                <span class="bodywork-badge">&#9670; Bodywork Integrated</span>
+              </div>
+              <p class="credentials">Board-Certified Dance/Movement Therapist &bull; 13 years experience</p>
+              <p class="location">&#128205; The Hill / University Hill &bull; In-person only</p>
+              <div class="stars" aria-label="4.9 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="half-star">&#9733;</span>
+                <span class="rating-num">4.9</span>
+                <span class="review-count">(41 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Dance/Movement Therapy (DMT)</span>
+            <span class="mod mod-bodywork">Authentic Movement</span>
+            <span class="mod mod-bodywork">Body-Mind Centering</span>
+            <span class="mod">Somatic Experiencing</span>
+            <span class="mod">Expressive Arts Therapy</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Grief and loss, identity, embodiment, neurodivergence, LGBTQ+ affirming, chronic illness
+          </div>
+
+          <div class="bodywork-note">
+            <div class="bodywork-note-icon">&#9670;</div>
+            <p><strong>Bodywork Integration:</strong> Lisa's sessions take place in a dedicated movement studio. Clients are invited (never required) to explore emotion through improvised movement and body-based practices. Verbal processing is woven throughout. No dance experience required.</p>
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">K.O.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Feb 2026</span>
+              </div>
+              <p>"Lisa's dance/movement therapy approach helped me grieve in a way I couldn't through words. Moving my body through the emotion and then talking about it — I didn't know that was possible in a therapy room. Truly transformative."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">E.P.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Jan 2026</span>
+              </div>
+              <p>"As someone who was never athletic or 'a dancer,' I was nervous. Lisa created such a safe space. The movement work unlocked things talk therapy alone never touched."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$150–175 / 50 min</span>
+            <span class="insurance">Sliding scale &amp; LGBTQ+ reduced rates</span>
+          </div>
+        </article>
+
+        <!-- Card 8: Catherine Brooks -->
+        <article class="therapist-card" data-tags="sensorimotor se trauma relationships couples attachment">
+          <div class="card-top">
+            <div class="avatar" style="background:#c8b8d0;">CB</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Catherine Brooks, MFT</h3>
+              </div>
+              <p class="credentials">Marriage &amp; Family Therapist &bull; 16 years experience</p>
+              <p class="location">&#128205; Mapleton Hill &bull; In-person &amp; Telehealth</p>
+              <div class="stars" aria-label="4.7 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="half-star-dim">&#9733;</span>
+                <span class="rating-num">4.7</span>
+                <span class="review-count">(55 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Sensorimotor Psychotherapy</span>
+            <span class="mod">Emotionally Focused Therapy (EFT)</span>
+            <span class="mod">Somatic Experiencing</span>
+            <span class="mod">Gottman Method</span>
+            <span class="mod">Attachment-Based</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Couples, relationships, attachment trauma, infidelity recovery, co-parenting, family systems
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">M. &amp; J.T.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Jan 2026</span>
+              </div>
+              <p>"Catherine saved our marriage. She uses body-based awareness to help us recognize when we've been triggered, which cut through the cycles we'd been stuck in for years. Her somatic approach to couples work is unique."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">G.S.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Sep 2025</span>
+              </div>
+              <p>"Very skilled at somatic couples work. I appreciated her ability to help us both regulate during sessions. Highly recommend for couples dealing with attachment issues."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$190–210 / 50 min</span>
+            <span class="insurance">BCBS PPO, UnitedHealth</span>
+          </div>
+        </article>
+
+        <!-- Card 9: Thomas Okafor -->
+        <article class="therapist-card" data-tags="ifs se emdr trauma depression cultural identity">
+          <div class="card-top">
+            <div class="avatar" style="background:#b8c8b8;">TO</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Thomas Okafor, LCSW</h3>
+              </div>
+              <p class="credentials">Licensed Clinical Social Worker &bull; 8 years experience</p>
+              <p class="location">&#128205; Central Boulder &bull; In-person &amp; Telehealth</p>
+              <div class="stars" aria-label="4.8 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="half-star">&#9733;</span>
+                <span class="rating-num">4.8</span>
+                <span class="review-count">(31 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Internal Family Systems (IFS)</span>
+            <span class="mod">Somatic Experiencing</span>
+            <span class="mod">EMDR</span>
+            <span class="mod">Narrative Therapy</span>
+            <span class="mod">Culturally Responsive Care</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Racial trauma, cultural identity, intergenerational trauma, depression, anxiety, BIPOC-affirming
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">O.A.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Feb 2026</span>
+              </div>
+              <p>"Finally finding a therapist who genuinely understands racial trauma from a somatic lens has been life-changing. Thomas holds cultural nuance alongside deep trauma expertise — a rare combination."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">I.M.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Nov 2025</span>
+              </div>
+              <p>"His IFS and somatic work together helped me understand my responses to racial stress in a completely new way. Compassionate, brilliant, highly recommended."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$140–165 / 50 min</span>
+            <span class="insurance">Sliding scale &amp; BIPOC reduced rates</span>
+          </div>
+        </article>
+
+        <!-- Card 10: Elena Vasquez -->
+        <article class="therapist-card bodywork-integrated" data-tags="bodywork hakomi sensorimotor trauma womens somatic">
+          <div class="card-top">
+            <div class="avatar" style="background:#d0b8b8;">EV</div>
+            <div class="card-meta">
+              <div class="name-row">
+                <h3>Elena Vasquez, MA, LPC</h3>
+                <span class="bodywork-badge">&#9670; Bodywork Integrated</span>
+              </div>
+              <p class="credentials">Licensed Professional Counselor &bull; 12 years experience</p>
+              <p class="location">&#128205; South Boulder &bull; In-person only</p>
+              <div class="stars" aria-label="5.0 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                <span class="rating-num">5.0</span>
+                <span class="review-count">(22 reviews)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalities">
+            <span class="mod mod-primary">Hakomi Method</span>
+            <span class="mod mod-bodywork">Somatic Touch Therapy</span>
+            <span class="mod mod-bodywork">Pre &amp; Perinatal Somatic Therapy</span>
+            <span class="mod">Sensorimotor Psychotherapy</span>
+            <span class="mod">Relational Somatic Healing</span>
+          </div>
+
+          <div class="specialties">
+            <strong>Specialties:</strong> Perinatal &amp; birth trauma, postpartum, early developmental trauma, women's health, embodiment
+          </div>
+
+          <div class="bodywork-note">
+            <div class="bodywork-note-icon">&#9670;</div>
+            <p><strong>Bodywork Integration:</strong> Elena specializes in pre- and perinatal somatic therapy and uses gentle touch, breathwork, and rocking rhythms therapeutically. She has additional training in somatic touch for perinatal trauma and early developmental healing.</p>
+          </div>
+
+          <div class="reviews">
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">H.C.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Jan 2026</span>
+              </div>
+              <p>"Elena's work with my birth trauma was the gentlest, most profound healing I've experienced. She combines talking and touch in a way that feels completely safe and deeply effective."</p>
+            </div>
+            <div class="review">
+              <div class="review-header">
+                <span class="reviewer">F.R.</span>
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-date">Dec 2025</span>
+              </div>
+              <p>"I came to Elena after a traumatic delivery. Her combination of somatic touch and talk therapy helped me heal in ways I didn't think were possible. 5 stars isn't enough."</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="rate">$170–195 / 50 min</span>
+            <span class="insurance">Sliding scale available</span>
+          </div>
+        </article>
+
+      </div><!-- /cards-grid -->
+
+      <div class="no-results" id="noResults" style="display:none;">
+        <p>No therapists match your current filters. Try broadening your search.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MODALITY GLOSSARY ===== -->
+  <section class="glossary-section">
+    <div class="container">
+      <h2 class="section-title">Modality Guide</h2>
+      <div class="glossary-grid">
+        <div class="glossary-item">
+          <h4>Somatic Experiencing (SE)</h4>
+          <p>Developed by Dr. Peter Levine, SE focuses on bodily sensations to heal trauma responses. Practitioners guide clients to track physical sensations and complete thwarted defensive responses.</p>
+        </div>
+        <div class="glossary-item">
+          <h4>Hakomi Method</h4>
+          <p>A mindfulness-based, somatic psychotherapy using present-moment awareness, gentle experiments, and sometimes therapeutic touch to access unconscious material held in the body.</p>
+        </div>
+        <div class="glossary-item">
+          <h4>Sensorimotor Psychotherapy</h4>
+          <p>Developed by Pat Ogden, this approach uses movement, posture, and sensation as primary entry points for trauma processing alongside cognitive and emotional work.</p>
+        </div>
+        <div class="glossary-item">
+          <h4>EMDR</h4>
+          <p>Eye Movement Desensitization and Reprocessing uses bilateral stimulation to help the brain reprocess traumatic memories. Strong evidence base for PTSD treatment.</p>
+        </div>
+        <div class="glossary-item">
+          <h4>Biodynamic Craniosacral Therapy</h4>
+          <p>A gentle, hands-on bodywork modality that works with the craniosacral rhythm and nervous system. When offered by a licensed therapist, it can be integrated with verbal processing.</p>
+        </div>
+        <div class="glossary-item">
+          <h4>Dance/Movement Therapy (DMT)</h4>
+          <p>A board-certified clinical specialty that uses movement and dance as a primary therapeutic tool for emotional, cognitive, and social integration.</p>
+        </div>
+        <div class="glossary-item">
+          <h4>Internal Family Systems (IFS)</h4>
+          <p>A model that understands the psyche as containing multiple "parts." Somatic-IFS additionally tracks where these parts live in the body, using physical sensation as a guide.</p>
+        </div>
+        <div class="glossary-item">
+          <h4>Trauma-Sensitive Yoga (TSY)</h4>
+          <p>A clinical adaptation of yoga for trauma survivors, emphasizing interoception (inner body awareness) and choice. When offered in a therapy session, it bridges body and mind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">&#9675;</span>
+        <span>Somatic Boulder</span>
+      </div>
+      <p class="footer-note">This directory is for informational purposes. All therapist profiles are representative examples. Always verify credentials and insurance coverage directly with practitioners. If you are in crisis, contact the <strong>988 Suicide &amp; Crisis Lifeline</strong> by calling or texting <strong>988</strong>.</p>
+      <p class="footer-copy">&copy; 2026 Somatic Therapists Boulder Directory. Boulder, Colorado.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
